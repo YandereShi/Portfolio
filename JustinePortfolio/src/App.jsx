@@ -1,0 +1,16 @@
+import Cover from './Components/Cover.jsx'
+import About from './Components/About.jsx'
+import Highlight from './Components/Highlight.jsx'
+import Info from './Components/Info.jsx'
+import './App.css'
+
+export default function App() {
+  return (
+    <main>
+      <Cover />
+      <About />
+      <Highlight />
+      <Info />
+    </main>
+  )
+}
