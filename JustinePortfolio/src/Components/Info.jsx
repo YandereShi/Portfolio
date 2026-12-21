@@ -53,7 +53,9 @@ export default function Info(){
 
                         <div className="ContactRow">
                             <a className="InfoButton"
-                                href="mailto:justine.alentajan05@gmail.com">
+                                href="https://mail.google.com/mail/?view=cm&fs=1&to=justine.alentajan05@gmail.com"
+                                target="_blank"
+                                rel="noopener noreferrer">
                                 <img src={gmail} alt="Gmail" />
                             </a>
                             <span>justine.alentajan05@gmail.com</span>
