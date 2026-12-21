@@ -38,26 +38,38 @@ export default function Info(){
                     <h2>Connect with me</h2>
 
                     <div className="ContactButtons">
-                        <a className="InfoButton" href="https://github.com/YOUR_USERNAME">
-                            <img
-                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
-                                alt=""
-                            />
-                            GitHub
-                        </a>
+                        <div className="ContactRow">
+                            <a className="InfoButton"
+                                href="https://github.com/YandereShi"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                <img
+                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                                    alt="GitHub"
+                                />
+                            </a>
+                            <span>YandereShi</span>
+                        </div>
 
-                        <a className="InfoButton" href="mailto:YOUR_EMAIL@gmail.com">
-                            <img src={gmail} alt="" />
-                            Gmail
-                        </a>
+                        <div className="ContactRow">
+                            <a className="InfoButton"
+                                href="mailto:justine.alentajan05@gmail.com">
+                                <img src={gmail} alt="Gmail" />
+                            </a>
+                            <span>justine.alentajan05@gmail.com</span>
+                        </div>
 
-                        <a className="InfoButton" href="https://discord.com/users/YOUR_USER_ID">
-                            <img src={discord} alt="" />
-                            Discord
-                        </a>
+                        <div className="ContactRow">
+                            <a className="InfoButton"
+                                href="https://discord.com/users/1180059777561264129"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                <img src={discord} alt="Discord" />
+                            </a>
+                            <span>yanderesh1</span>
+                        </div>
                     </div>
                 </div>
-                
             </div>
         </section>
     );

@@ -1,4 +1,5 @@
 import pfp from '../assets/pfp.jpg'
+import mapIcon from '../Svg/Map.svg'
 
 export default function About() {
   return (
@@ -19,11 +20,18 @@ export default function About() {
           </p>
         </div>
 
-        <img
-          className="AboutPhoto"
-          src={pfp}
-          alt="Justine's profile picture"
-        />
+        <div className="AboutProfile">
+          <img
+              className="AboutPhoto"
+              src={pfp}
+              alt="Justine's profile picture"
+          />
+
+          <div className="AboutLocation">
+              <img src={mapIcon} alt="" />
+              <span>Malabon City, Philippines</span>
+          </div>
+      </div>
       </div>
     </section>
   )
