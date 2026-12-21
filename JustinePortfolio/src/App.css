@@ -3,22 +3,13 @@ html {
   scroll-padding-top: 120px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .NavLinks a:is(:hover, :focus-visible) {
-    transform: none;
-  }
-}
+/* Cover Section */
 
 .Cover {
-  box-sizing: border-box; 
+  box-sizing: border-box;
   display: flex;
   align-items: center;
-  padding: 10px 8vw;
-  padding-left: 4vw;
+  padding: 120px 8vw 48px 4vw;
   background-color: #1c162a;
   color: #faf7ff;
   min-height: 82svh;
@@ -55,7 +46,7 @@ html {
   color: #FFD78A;
 }
 
-/*About Section*/
+/* About Section */
 
 .About {
   padding: 28px 8vw 64px;
@@ -109,6 +100,7 @@ html {
   display: block;
   width: 100%;
   height: auto;
+  object-fit: cover;
   place-self: center;
   border-radius: 16px;
   aspect-ratio: 4 / 5;
@@ -137,7 +129,7 @@ html {
   filter: invert(1);
 }
 
-/* Higlihgt Section */
+/* Highlight Section */
 
 .Highlight {
   padding: 56px 4vw 80px;
@@ -362,14 +354,7 @@ html {
   transform: scale(1.05);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .InfoButton:is(:hover, :focus-visible),
-  .HighlightCard:is(:hover, :focus-visible) {
-    transform: none;
-  }
-}
-
-/* sa Navbar */
+/* Navbar Section */
 
 .Navbar {
   position: fixed;
@@ -419,4 +404,255 @@ html {
   background-color: #ffd78a;
   color: #170e25;
   transform: scale(1.05);
+}
+
+/* Responsive Layout */
+
+@media (max-width: 1100px) {
+  .About, .Info {
+    padding-inline: 4vw;
+  }
+
+  .AboutCard, .InfoCard {
+    padding: 24px;
+    gap: 24px;
+  }
+
+  .InfoCard h2 {
+    font-size: 3rem;
+  }
+
+  .AboutBio, .AboutRoles, .AboutLocation, .ContactRow span {
+    font-size: 1.05rem;
+  }
+
+  .AboutBio {
+    text-align: left;
+  }
+
+  .ContactRow {
+    gap: 12px;
+  }
+
+  .ContactButtons .InfoButton {
+    padding: 8px;
+  }
+
+  .ContactButtons img {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 900px) {
+  .Navbar {
+    width: calc(100% - 32px);
+    top: 12px;
+    padding: 8px 18px;
+  }
+
+  .NavLinks {
+    gap: 4px;
+  }
+
+  .NavLinks a {
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  .About h1, .Highlight h1, .Info h1 {
+    font-size: clamp(2.5rem, 8vw, 4rem);
+  }
+
+  .AboutCard h3, .InfoCard h2 {
+    font-size: clamp(2.25rem, 6.5vw, 3rem);
+  }
+
+  .AboutCard {
+    gap: 18px;
+  }
+
+  .AboutLocation {
+    flex-wrap: wrap;
+    text-align: center;
+    font-size: 0.95rem;
+  }
+
+  .InfoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .InfoCard {
+    min-height: auto;
+    padding-block: 32px;
+  }
+
+  .HighlightGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .HighlightCard:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    box-sizing: border-box;
+    width: calc(50% - 10px);
+  }
+}
+
+@media (max-width: 800px) {
+  .AboutCard {
+    grid-template-columns: 1fr;
+  }
+
+  .AboutProfile {
+    grid-row: 1;
+    justify-self: center;
+    width: min(100%, 250px);
+    gap: 10px;
+  }
+
+  .AboutCard h3, .AboutRoles {
+    text-align: center;
+  }
+
+  .AboutBio {
+    max-width: 60ch;
+    margin: 18px auto 0;
+  }
+}
+
+@media (max-width: 600px) {
+  html {
+    scroll-padding-top: 90px;
+  }
+
+  .Navbar {
+    width: calc(100% - 20px);
+    padding: 4px 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    border-radius: 18px;
+  }
+
+  .NavLogo {
+    font-size: clamp(1.6rem, 7.5vw, 2.25rem);
+  }
+
+  .NavLinks {
+    gap: 0;
+  }
+
+  .NavLinks a {
+    font-size: clamp(0.875rem, 3.8vw, 1rem);
+    padding: 12px 6px;
+  }
+
+  .Cover {
+    padding: 100px 5vw 48px;
+    text-align: center;
+  }
+
+  .Cover h1 {
+    font-size: clamp(3rem, 13vw, 4.5rem);
+    letter-spacing: normal;
+  }
+
+  .Cover h1 span {
+    display: block;
+    font-size: 1.4em;
+  }
+
+  .Cover p {
+    font-size: clamp(1.45rem, 6.5vw, 2rem);
+  }
+
+  .About, .Highlight, .Info {
+    padding: 24px 4vw 40px;
+  }
+
+  .AboutCard, .InfoCard {
+    padding: 24px 16px;
+  }
+
+  .AboutBio, .AboutRoles {
+    font-size: 1rem;
+  }
+
+  .HighlightGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .HighlightCard:last-child:nth-child(odd) {
+    width: 100%;
+  }
+
+  .HighlightGrid, .AboutCard, .InfoGrid {
+    margin-top: 22px;
+  }
+
+  .InfoCard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .LabsOrbit {
+    width: min(100%, 300px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .ContactRow span {
+    font-size: clamp(0.875rem, 3.9vw, 1rem);
+  }
+}
+
+@media (max-width: 370px) {
+  .LabsOrbit {
+    transform: scale(0.8);
+  }
+}
+
+@media (hover: none), (pointer: coarse), (max-width: 600px) {
+  .HighlightCard:is(:hover, :focus-visible) {
+    transform: none;
+  }
+
+  .ProjectOverlay {
+    position: static;
+    opacity: 1;
+    padding: 16px 8px 8px;
+    background: transparent;
+    backdrop-filter: none;
+  }
+
+  .ProjectOverlay h2 {
+    margin-top: 10px;
+    font-size: 2.25rem;
+  }
+
+  .ProjectOverlay p, .ProjectTags {
+    font-size: 0.95rem;
+  }
+
+  .ProjectTags span {
+    background-color: #3a274c;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .OrbitIcon {
+    animation-play-state: paused;
+  }
+
+  .NavLinks a:is(:hover, :focus-visible),
+  .InfoButton:is(:hover, :focus-visible),
+  .HighlightCard:is(:hover, :focus-visible) {
+    transform: none;
+  }
 }

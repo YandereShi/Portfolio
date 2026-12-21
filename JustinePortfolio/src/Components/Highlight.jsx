@@ -16,9 +16,9 @@ const projects = [
         tags: ['Game']
     },
     {
-        title: 'Coming Soon',
+        title: 'Wala pa',
         image: placeholder,
-        date: 'In Development',
+        date: 'Baka bukas',
         tags: ['Project']
     }
 ]
