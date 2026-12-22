@@ -1,5 +1,6 @@
 import gmail from '../Svg/Gmail.svg'
 import discord from '../Svg/Discord.svg'
+import { Link } from 'react-router'
 
 const icons = [
     'javascript/javascript-original.svg',
@@ -20,7 +21,7 @@ export default function Info(){
                 <div className="InfoCard InfoProjects">
                     <h2>Check out all my projects in one spot</h2>
                     <div className="LabsOrbit">
-                        <button className="InfoButton">Labs</button>
+                        <Link to="/labs" className="InfoButton">Labs</Link>
 
                         {icons.map((icon, index) => (
                             <img

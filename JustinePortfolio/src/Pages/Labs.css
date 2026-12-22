@@ -1,0 +1,70 @@
+/* Labs Cover Section */
+
+.Labs {
+    min-height: 100svh;
+    background-color: #251439;
+}
+
+.Cover.LabCover {
+    background-image:
+        linear-gradient(to bottom, transparent 55%, #251439 100%),
+        linear-gradient(90deg, rgba(20, 12, 32, 0.85), rgba(20, 12, 32, 0.25)),
+        url('../assets/Tree.gif');
+}
+
+/* Projects Section */
+
+.LabProjects {
+    padding: 40px 4vw 80px;
+}
+
+.ProjectFilters {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: clamp(6px, 2vw, 16px);
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #170e25;
+    border: 1px solid #3a274c;
+    border-radius: 20px;
+}
+
+.FilterButton {
+    padding: 12px clamp(10px, 4vw, 40px);
+    border: 0;
+    border-radius: 12px;
+    background-color: transparent;
+    color: #faf7ff;
+    font-family: inherit;
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.FilterButton[aria-pressed="true"] {
+    background-color: #e1c7ff;
+    color: #170e25;
+}
+
+.FilterButton:focus-visible {
+    outline: 2px solid #ffd78a;
+    outline-offset: 3px;
+}
+
+@media (hover: hover) {
+    .FilterButton[aria-pressed="false"]:hover {
+        background-color: #ffd78a;
+        color: #170e25;
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .FilterButton:hover {
+        transform: scale(1.05);
+    }
+}
