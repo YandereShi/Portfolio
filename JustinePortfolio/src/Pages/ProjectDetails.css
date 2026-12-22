@@ -1,0 +1,148 @@
+.ProjectDetails {
+    min-height: 100svh;
+    background-color: #251439;
+    color: #faf7ff;
+}
+
+.ProjectBanner {
+    height: 60svh;
+    max-height: 72vw;
+    background: #170e25 center / cover no-repeat;
+}
+
+.ProjectContent {
+    display: flow-root;
+    width: min(80%, 1320px);
+    margin: 0 auto;
+    padding-bottom: 100px;
+    overflow-wrap: anywhere;
+}
+
+.ProjectContent:only-child {
+    padding-top: 15svh;
+}
+
+.ProjectContent:only-child h1 {
+    margin-bottom: 32px;
+}
+
+.BackButton {
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 3.8em;
+    margin: -1.9em 0 clamp(24px, 3vw, 36px);
+    padding: 0.65em clamp(20px, 4vw, 42px);
+    border: 0.4em solid #251439;
+    border-radius: 1.4em;
+    background-color: #e1c7ff;
+    color: #170e25;
+    font: 700 clamp(1rem, 0.875rem + 0.5vw, 1.25rem) / 1.2 system-ui, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.BackButton:focus-visible {
+    outline: 3px solid #ffd78a;
+    outline-offset: 2px;
+}
+
+@media (hover: hover) {
+    .BackButton:hover {
+        background-color: #ffd78a;
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .BackButton:hover {
+        transform: scale(1.05);
+    }
+}
+
+.ProjectContent h1 {
+    margin: 0;
+    font: 700 clamp(4rem, 7vw, 7rem) / 1 'Caveat', cursive;
+    color: #ffd78a;
+}
+
+.ProjectContent h2 {
+    margin: 0 0 18px;
+    font: 700 clamp(2.5rem, 4vw, 4rem) / 1 'Caveat', cursive;
+    color: #e1c7ff;
+}
+
+.ProjectContent p {
+    margin: 0;
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    line-height: 1.7;
+}
+
+.ProjectContent .ProjectDate {
+    margin: 16px 0 20px;
+    font-weight: 600;
+}
+
+.ProjectSpecs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    margin-top: 64px;
+}
+
+.StackIcons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(10px, 6px + 1vw, 20px);
+}
+
+.StackIcons img {
+    width: clamp(32px, 26px + 2vw, 52px);
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.StackIcons img[alt="Unity"] {
+    filter: invert(1);
+}
+
+.PlatformIcons img[data-platform="PC"] {
+    filter: invert(76%) sepia(32%) saturate(1062%) hue-rotate(167deg);
+}
+
+.PlatformIcons img[data-platform="Browser"] {
+    filter: invert(86%) sepia(31%) saturate(800%) hue-rotate(340deg);
+}
+
+.ProjectDescription {
+    margin-top: 56px;
+}
+
+.ProjectDescription p {
+    line-height: 1.8;
+    color: #f2eafa;
+    white-space: pre-line;
+    text-align: justify;
+    hyphens: auto;
+}
+
+@media (max-width: 768px) {
+    .ProjectBanner {
+        height: 40svh;
+    }
+
+    .ProjectContent {
+        width: 90%;
+        padding-bottom: 64px;
+    }
+
+    .ProjectSpecs {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-top: 40px;
+    }
+
+    .ProjectDescription {
+        margin-top: 40px;
+    }
+}
